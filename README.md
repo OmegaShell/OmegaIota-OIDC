@@ -1,3 +1,7 @@
+<!-- omega-reference-overview -->
+> **OmegaShell research reference:** OpenID Connect identity provider reference. This repository preserves upstream documentation and is maintained for evaluation in [OmegaIota](https://github.com/OmegaShell/OmegaIota). It is not a standalone released Omega product. Existing upstream attribution and license terms apply.
+<!-- end omega-reference-overview -->
+
 # OpenID Connect Identity Provider for Sign-In with Ethereum
 
 ## Getting Started
